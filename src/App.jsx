@@ -6,6 +6,7 @@ function App() {
       {/* Encabezado */}
       <header className="bg-pink-100/90 backdrop-blur-md sticky top-0 z-50 shadow-md">
         <div className="container mx-auto flex justify-between items-center p-6">
+          <img src="/logo.png" alt="" className="w-16 h-16"/>
           <h1 className="text-3xl font-extrabold tracking-tight text-rose-600">
             Pastelería y Panadería
           </h1>

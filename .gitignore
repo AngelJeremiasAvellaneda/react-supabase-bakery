@@ -32,3 +32,6 @@ dist-ssr/
 *.sln
 *.sw?
 coverage/
+
+# Key to DataBase
+.env.local
